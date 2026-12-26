@@ -1,0 +1,20 @@
+{
+  "categories": [
+    {
+      "id": "stores",
+      "name": "متاجر"
+    },
+    {
+      "id": "restaurants",
+      "name": "مطاعم"
+    },
+    {
+      "id": "education",
+      "name": "تعليم"
+    },
+    {
+      "id": "services",
+      "name": "خدمات"
+    }
+  ]
+}

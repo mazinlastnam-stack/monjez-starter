@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>شحن الألعاب | منجز</title><link rel="stylesheet" href="assets/css/style.css"></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">منجز<span>Monjez</span></a><nav><a href="index.html">الرئيسية</a><a href="products.html">القوالب</a><a href="services.html">خدمات التصميم</a></nav></header>
+<main class="container section">
+<p class="eyebrow">خدمات الألعاب</p><h1>شحن الألعاب</h1><p class="lead">اطلب شحن رصيد لعبتك بسهولة. نراجع طلبك ونتواصل معك لتأكيد الباقة والسعر قبل تحويل المبلغ عبر بنكك.</p>
+<div id="games-list" class="product-grid" aria-live="polite"><p class="muted">جارٍ تحميل الألعاب...</p></div>
+<section class="panel" style="max-width:720px;margin-top:30px">
+<h2>إرسال طلب شحن</h2>
+<form id="game-order-form" class="form-card" style="margin:0;max-width:none">
+<label>اللعبة<select name="game" id="game-select" required><option value="">اختر اللعبة</option></select></label>
+<label id="player-id-wrap">معرّف اللاعب<input name="playerId" id="player-id" required placeholder="أدخل المعرّف كما يظهر داخل اللعبة"></label>
+<label id="region-wrap" hidden>المنطقة / الخادم<select name="region" id="region"><option value="">اختر المنطقة إن كانت معروفة</option><option>Global</option><option>Middle East</option><option>Other / لا أعرف</option></select></label>
+<label>الباقة المطلوبة<input name="package" required placeholder="اكتب اسم أو عدد الجواهر / UC المطلوبة"></label>
+<label>الاسم<input name="name" required></label>
+<label>رقم واتساب<input name="phone" required inputmode="tel" placeholder="رقم يمكن التواصل معك عبره"></label>
+<label>ملاحظات إضافية<textarea name="notes" rows="3" placeholder="أي تفاصيل تساعدنا في تنفيذ الطلب"></textarea></label>
+<div class="notice">لا ترسل كلمة مرور حساب اللعبة أو رمز التحقق (OTP). نحتاج معرّف اللاعب فقط. لا تحوّل أي مبلغ قبل تأكيد السعر وطريقة التنفيذ.</div>
+<button class="btn" type="submit">إرسال طلب الشحن</button><p class="form-message" aria-live="polite"></p>
+</form></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><b>منجز Monjez</b><span>© 2026 جميع الحقوق محفوظة</span><a href="admin/login.html">دخول الإدارة</a></div></footer>
+<script src="assets/js/config.js"></script><script src="assets/js/store.js"></script></body></html>
